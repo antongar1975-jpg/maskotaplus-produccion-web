@@ -1,0 +1,1 @@
+function t(n){return n.length===1&&!n[0].internal&&!n[0].can_manage_access?n[0].id:""}function l(n){if(!n.length||n.some(a=>a.internal||a.can_manage_access))return null;const e=t(n);return"./proyectos.html"+(e?"?project="+encodeURIComponent(e):"")}export{l as e,t as s};
